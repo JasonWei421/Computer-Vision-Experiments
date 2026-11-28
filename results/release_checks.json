@@ -10,7 +10,7 @@
   "unit_tests_passed": 4,
   "smoke_checks": [
     {
-      "command": "python train.py --synthetic --epochs 1 --output",
+      "command": "python train.py --synthetic --epochs 1 --output outputs/cifar.pt",
       "exit_code": 0,
       "result": {
         "synthetic": true,
@@ -23,7 +23,7 @@
       }
     },
     {
-      "command": "python train.py --synthetic --task denoising --epochs",
+      "command": "python train.py --synthetic --task denoising --epochs 1 --output outputs/denoise.pt",
       "exit_code": 0,
       "result": {
         "synthetic": true,
