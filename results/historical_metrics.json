@@ -1,0 +1,22 @@
+{
+  "source": "saved coursework notebook outputs; not rerun at release",
+  "cifar10": {
+    "standard_test_accuracy_percent": 85.26,
+    "timed_runs_test_accuracy_percent": [
+      75.88,
+      75.71,
+      75.92,
+      76.05,
+      76.64
+    ],
+    "mean_test_accuracy_percent": 76.04,
+    "reported_training_seconds_about": 59.5,
+    "hardware": "T4",
+    "protocol": "coursework custom split, not standard official train/test protocol"
+  },
+  "voc2007": {
+    "test_map50": 0.8689,
+    "test_map50_95": 0.6568,
+    "model": "fine-tuned pretrained YOLOv8s"
+  }
+}

@@ -1,0 +1,4 @@
+-r requirements.txt
+ultralytics>=8.0
+matplotlib>=3.7
+pandas>=2.0
